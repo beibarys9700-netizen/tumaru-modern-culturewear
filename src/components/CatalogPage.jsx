@@ -114,7 +114,7 @@ export default function CatalogPage({
 
           {/* Цвет */}
           <div className="flex flex-wrap items-center gap-1.5">
-            {['all', 'burgundy', 'black', 'washed_black', 'espresso', 'taupe', 'ivory'].map((c) => (
+            {['all', 'burgundy', 'black', 'charcoal', 'olive', 'espresso', 'taupe', 'ivory', 'washed_black'].map((c) => (
               <button
                 key={c}
                 onClick={() => setColorFilter(c)}
