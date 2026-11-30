@@ -42,7 +42,7 @@ export default function SplitBanner({ openCatalog, openSize }) {
       <Block
         title="Modern Essentials"
         sub="320 GSM Heavyweight Knit"
-        img="/products/hoodie1/02-oversized.jpg"
+        img="/images/split-left.jpg"
         a={BRAND.name}
         b="Смотреть коллекцию"
         onClickA={openCatalog}
@@ -52,7 +52,7 @@ export default function SplitBanner({ openCatalog, openSize }) {
         id="community"
         title="Community & Lookbook"
         sub="Streetwear & Footwear"
-        img="/products/hoodie2/05-detail.jpg"
+        img="/images/split-right.jpg"
         a="Подобрать размер"
         b="Instagram"
         onClickA={openSize}
